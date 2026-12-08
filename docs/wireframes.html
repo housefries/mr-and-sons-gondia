@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic Wireframes — M. R. &amp; Sons, Gondia</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      background-color: #faf6f0;
+      color: #3b281e;
+      padding: 28px;
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-family: Georgia, serif;
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      color: #6e5a4f;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .sketch-card {
+      background: #ffffff;
+      border: 1px solid #cbb9a4;
+      padding: 16px;
+    }
+    .sketch-card h2 {
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+    .sketch-card p {
+      font-size: 12.5px;
+      color: #6e5a4f;
+      margin-bottom: 10px;
+    }
+    .wire-box {
+      border: 1.5px solid #5e4032;
+      padding: 8px;
+      font-size: 11.5px;
+      background: #fdfbf8;
+    }
+    .w-nav, .w-sec, .w-foot {
+      border: 1px dashed #8c6a58;
+      padding: 6px 8px;
+      margin-bottom: 7px;
+      background: #fff;
+    }
+    .w-foot { margin-bottom: 0; background: #f2e8dc; }
+    .w-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 7px;
+    }
+    .w-row-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 7px;
+    }
+    .w-cell {
+      border: 1px dashed #8c6a58;
+      padding: 8px 6px;
+      text-align: center;
+      background: #fff;
+    }
+    @media (max-width: 720px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Basic Website Wireframes — M. R. &amp; Sons (APMC Gondia)</h1>
+    <p class="subtitle">Simple layout plan for the 4 pages before writing HTML and CSS.</p>
+
+    <div class="grid">
+      <div class="sketch-card">
+        <h2>1. Homepage (index.html)</h2>
+        <p>Main intro, shop photo, buyer sections, timings &amp; quick numbers.</p>
+        <div class="wire-box">
+          <div class="w-nav"><strong>Header:</strong> M. R. &amp; Sons (text) | Home · About · Vegetables · Contact</div>
+          <div class="w-row">
+            <div class="w-cell"><strong>Hero Text</strong><br>APMC Gondia intro + Buttons (View Vegetables / WhatsApp)</div>
+            <div class="w-cell"><strong>Produce Photo</strong><br>(Fresh Vegetables Banner)</div>
+          </div>
+          <div class="w-row-3">
+            <div class="w-cell">Weddings &amp; Caterers</div>
+            <div class="w-cell">Hotels &amp; Hostels</div>
+            <div class="w-cell">Local Shops &amp; Retail</div>
+          </div>
+          <div class="w-row">
+            <div class="w-cell">Shop Hours &amp; Address</div>
+            <div class="w-cell">5 Quick Contact Numbers</div>
+          </div>
+          <div class="w-foot"><strong>Footer:</strong> Address + Page Links</div>
+        </div>
+      </div>
+
+      <div class="sketch-card">
+        <h2>2. About Us (about.html)</h2>
+        <p>Background of M. R. &amp; Sons and table of how orders work.</p>
+        <div class="wire-box">
+          <div class="w-nav"><strong>Header:</strong> M. R. &amp; Sons | Navigation Links</div>
+          <div class="w-sec"><strong>Page Title:</strong> About M. R. &amp; Sons (APMC Gondia)</div>
+          <div class="w-row">
+            <div class="w-cell">Shop Story &amp; Daily Mandi Process</div>
+            <div class="w-cell">Mandi Stall Photo</div>
+          </div>
+          <div class="w-sec"><strong>Table:</strong> Buyer Type | Order Size | How Ordering Works</div>
+          <div class="w-sec">3 Small Cards: Clear Numbers · Easy List · Timings</div>
+          <div class="w-foot"><strong>Footer:</strong> Address + Page Links</div>
+        </div>
+      </div>
+
+      <div class="sketch-card">
+        <h2>3. Vegetables &amp; Supply (services.html)</h2>
+        <p>Category filter, vegetable cards, list builder, and packing table.</p>
+        <div class="wire-box">
+          <div class="w-nav"><strong>Header:</strong> M. R. &amp; Sons | Navigation Links</div>
+          <div class="w-sec"><strong>Filter Buttons:</strong> All | Daily Staples | Seasonal Sabzi | Bulk &amp; Events</div>
+          <div class="w-row-3">
+            <div class="w-cell">Potato/Onion + Add btn</div>
+            <div class="w-cell">Tomato/Chilli + Add btn</div>
+            <div class="w-cell">Gobhi/Brinjal + Add btn</div>
+          </div>
+          <div class="w-sec"><strong>Quick Sabzi List Box:</strong> Selected Items + Send to Contact Form</div>
+          <div class="w-sec"><strong>Packing Table:</strong> Category · Items · Typical Packing · Lead Time</div>
+          <div class="w-foot"><strong>Footer:</strong> Address + Page Links</div>
+        </div>
+      </div>
+
+      <div class="sketch-card">
+        <h2>4. Contact &amp; Enquiry (contact.html)</h2>
+        <p>Vegetable list form with WhatsApp option, shop numbers, and FAQs.</p>
+        <div class="wire-box">
+          <div class="w-nav"><strong>Header:</strong> M. R. &amp; Sons | Navigation Links</div>
+          <div class="w-sec"><strong>Page Title:</strong> Contact &amp; Vegetable Enquiry</div>
+          <div class="w-row">
+            <div class="w-cell"><strong>Enquiry Form</strong><br>Name, Phone, Order Type, Area, Date, Vegetable List<br>[Save] [Open in WhatsApp]</div>
+            <div class="w-cell"><strong>Shop Info</strong><br>APMC Address + Map Link + 5 Numbers<br><strong>3 FAQ Toggles</strong></div>
+          </div>
+          <div class="w-foot"><strong>Footer:</strong> Address + Page Links</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
