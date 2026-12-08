@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vegetables &amp; Supply | M. R. &amp; Sons, Gondia</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html">
+        <span class="brand-title">M. R. &amp; Sons</span>
+        <span class="brand-subtitle">Meghraj Roopchand Durgani, APMC Gondia</span>
+      </a>
+
+      <button id="menu-btn" class="menu-btn" type="button">Menu</button>
+
+      <nav>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html" class="active">Vegetables &amp; Supply</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-top">
+      <div class="container">
+        <h1>Vegetables &amp; Supply</h1>
+        <p>Filter common items and build a quick sabzi list to send on WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-row">
+          <button type="button" class="filter-btn active" data-category="all">All Items</button>
+          <button type="button" class="filter-btn" data-category="staples">Daily Staples</button>
+          <button type="button" class="filter-btn" data-category="seasonal">Seasonal Vegetables</button>
+          <button type="button" class="filter-btn" data-category="bulk">Bulk &amp; Catering</button>
+        </div>
+
+        <div class="three-col">
+          <article class="card veg-card" data-category="staples">
+            <img src="images/potatoes-sack.jpg" alt="Potatoes in wholesale jute sack">
+            <span class="label-tag">Daily Staple</span>
+            <h3>Potatoes &amp; Onions</h3>
+            <p>Available in 25 kg or 50 kg sacks as well as smaller retail quantities.</p>
+            <button type="button" class="btn btn-nude btn-small add-veg-btn" data-item="Potatoes and Onions">+ Add to List</button>
+          </article>
+
+          <article class="card veg-card" data-category="staples">
+            <img src="images/vegetable-basket.jpg" alt="Fresh capsicum and chillies in basket">
+            <span class="label-tag">Daily Staple</span>
+            <h3>Tomatoes, Chillies &amp; Ginger-Garlic</h3>
+            <p>Daily kitchen staples for hotels, mess kitchens, and local shops.</p>
+            <button type="button" class="btn btn-nude btn-small add-veg-btn" data-item="Tomatoes, Chillies and Ginger-Garlic">+ Add to List</button>
+          </article>
+
+          <article class="card veg-card" data-category="seasonal">
+            <img src="images/indian-stall.jpg" alt="Gourds, lemons and cauliflower at market stall">
+            <span class="label-tag">Seasonal</span>
+            <h3>Cauliflower, Cabbage &amp; Brinjal</h3>
+            <p>Fresh morning stock of gobhi, patta gobhi, and baingan for retail and events.</p>
+            <button type="button" class="btn btn-nude btn-small add-veg-btn" data-item="Cauliflower, Cabbage and Brinjal">+ Add to List</button>
+          </article>
+
+          <article class="card veg-card" data-category="seasonal">
+            <img src="images/produce-banner.webp" alt="Carrots, okra, green beans, bottle gourd and coriander">
+            <span class="label-tag">Seasonal</span>
+            <h3>Okra, Beans &amp; Bottle Gourd</h3>
+            <p>Fresh bhindi, green beans, lauki, carrots, and coriander brought in daily.</p>
+            <button type="button" class="btn btn-nude btn-small add-veg-btn" data-item="Okra, Green Beans, Carrots and Bottle Gourd">+ Add to List</button>
+          </article>
+
+          <article class="card veg-card" data-category="bulk">
+            <img src="images/indian-stall.jpg" alt="Bulk seasonal vegetables for wedding catering">
+            <span class="label-tag">Bulk &amp; Catering</span>
+            <h3>Wedding &amp; Event Orders</h3>
+            <p>Complete vegetable assortment sorted for marriage catering across Vidarbha.</p>
+            <button type="button" class="btn btn-nude btn-small add-veg-btn" data-item="Wedding / Event Bulk Vegetable Order">+ Add to List</button>
+          </article>
+
+          <article class="card veg-card" data-category="bulk">
+            <img src="images/potatoes-sack.jpg" alt="Wholesale sacks of potatoes for restaurants and shops">
+            <span class="label-tag">Bulk &amp; Catering</span>
+            <h3>Hotel &amp; Shop Wholesale Lots</h3>
+            <p>Regular morning supply for restaurants, dhabas, and village vegetable shops.</p>
+            <button type="button" class="btn btn-nude btn-small add-veg-btn" data-item="Hotel / Shop Wholesale Supply">+ Add to List</button>
+          </article>
+        </div>
+
+        <div class="sabzi-box">
+          <h3>Your Sabzi List</h3>
+          <p id="empty-msg" style="color:#5e4a3f;margin-top:6px;">
+            No items added yet. Click "+ Add to List" on any item above to build your WhatsApp message.
+          </p>
+          <ul id="sabzi-list" class="sabzi-list"></ul>
+          <div class="btn-group">
+            <button type="button" id="send-list-wa-btn" class="btn btn-brown btn-small">Open List in WhatsApp</button>
+            <button type="button" id="clear-list-btn" class="btn btn-nude btn-small">Clear List</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section nude-bg">
+      <div class="container">
+        <h2 class="section-heading">Packing &amp; Order Guide</h2>
+        <p class="section-text">Rates depend on daily APMC arrivals and are shared on call or WhatsApp.</p>
+
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Common Vegetables</th>
+                <th>Packing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Staples</td>
+                <td>Potato, Onion, Garlic, Ginger</td>
+                <td>5 kg, 10 kg, 25 kg, 50 kg sack</td>
+              </tr>
+              <tr>
+                <td>Daily Vegetables</td>
+                <td>Tomato, Chilli, Okra, Beans, Carrot, Gourds</td>
+                <td>Crate, basket, or custom kg</td>
+              </tr>
+              <tr>
+                <td>Leafy &amp; Garnish</td>
+                <td>Coriander, Lemon, Spinach, Methi</td>
+                <td>Bundles or kg</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <strong>M. R. &amp; Sons (Meghraj Roopchand Durgani)</strong>
+          <p>Manoharbhai Patel Navin Market Yard, APMC, Gondia, Maharashtra 441601</p>
+        </div>
+        <div>
+          <a href="index.html">Home</a> |
+          <a href="about.html">About Us</a> |
+          <a href="services.html">Vegetables &amp; Supply</a> |
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Website built with permission from M. R. &amp; Sons, Gondia (Student project for IIMBx Website Development).
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
